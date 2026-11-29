@@ -1,0 +1,203 @@
+{
+  "staged_reductions": 7,
+  "staged_proofs": 12,
+  "standalone_limit_bytes": 524288,
+  "max_bytes": 522503,
+  "total_bytes": 2161078,
+  "lint_passes": 19,
+  "accepted_by_local_official_checker": 19,
+  "pending": 0,
+  "failures": [],
+  "records": [
+    {
+      "file": "reductions/Green46.green_46.variants.lower.R3.H2.R1.lean",
+      "kind": "reduction",
+      "bytes": 22845,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "chris01-dev",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/2548"
+    },
+    {
+      "file": "reductions/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.lean",
+      "kind": "reduction",
+      "bytes": 9542,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ZedingZhang",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/5581"
+    },
+    {
+      "file": "reductions/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.lean",
+      "kind": "reduction",
+      "bytes": 5725,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "marcusbuffett",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/6197"
+    },
+    {
+      "file": "reductions/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.lean",
+      "kind": "reduction",
+      "bytes": 20649,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "physbuzz",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/7499"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean",
+      "kind": "proof",
+      "bytes": 200955,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "Abubakar2105",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/27981"
+    },
+    {
+      "file": "reductions/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.lean",
+      "kind": "reduction",
+      "bytes": 117926,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "LordMike",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/47637"
+    },
+    {
+      "file": "reductions/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.lean",
+      "kind": "reduction",
+      "bytes": 24469,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "LordMike",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/52832"
+    },
+    {
+      "file": "reductions/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.lean",
+      "kind": "reduction",
+      "bytes": 47198,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "LordMike",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/58008"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean",
+      "kind": "proof",
+      "bytes": 448101,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ppleskov",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/61781"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.lean",
+      "kind": "proof",
+      "bytes": 363268,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ppleskov",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/61863"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.lean",
+      "kind": "proof",
+      "bytes": 60550,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ppleskov",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/61958"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "kind": "proof",
+      "bytes": 20123,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ppleskov",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/53587"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.lean",
+      "kind": "proof",
+      "bytes": 12798,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ppleskov",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/53662"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.lean",
+      "kind": "proof",
+      "bytes": 522503,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "fullstackzach",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/58001"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.lean",
+      "kind": "proof",
+      "bytes": 40960,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ppleskov",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/50563"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H2.lean",
+      "kind": "proof",
+      "bytes": 3280,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ivillar",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/6551"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H1.R1.H3.lean",
+      "kind": "proof",
+      "bytes": 3489,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "ivillar",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/6550"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H1.R1.H2.lean",
+      "kind": "proof",
+      "bytes": 200023,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "retrage",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/66016"
+    },
+    {
+      "file": "proofs/Green46.green_46.variants.lower.R3.H2.R1.H2.lean",
+      "kind": "proof",
+      "bytes": 36674,
+      "lint": true,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "source_author": "PanPapag",
+      "source_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/3423"
+    }
+  ]
+}
